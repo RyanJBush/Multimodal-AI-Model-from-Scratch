@@ -1,0 +1,95 @@
+{
+  "accuracy_target": 0.85,
+  "balance": {
+    "test": {
+      "circle": {
+        "blue": 60,
+        "green": 60,
+        "red": 60,
+        "yellow": 60
+      },
+      "square": {
+        "blue": 60,
+        "green": 60,
+        "red": 60,
+        "yellow": 60
+      },
+      "triangle": {
+        "blue": 60,
+        "green": 60,
+        "red": 60,
+        "yellow": 60
+      }
+    },
+    "train": {
+      "circle": {
+        "blue": 216,
+        "green": 216,
+        "red": 216,
+        "yellow": 216
+      },
+      "square": {
+        "blue": 216,
+        "green": 216,
+        "red": 216,
+        "yellow": 216
+      },
+      "triangle": {
+        "blue": 216,
+        "green": 216,
+        "red": 216,
+        "yellow": 216
+      }
+    },
+    "validation": {
+      "circle": {
+        "blue": 36,
+        "green": 36,
+        "red": 36,
+        "yellow": 36
+      },
+      "square": {
+        "blue": 36,
+        "green": 36,
+        "red": 36,
+        "yellow": 36
+      },
+      "triangle": {
+        "blue": 36,
+        "green": 36,
+        "red": 36,
+        "yellow": 36
+      }
+    }
+  },
+  "blocks": [
+    36,
+    6,
+    10
+  ],
+  "colors": [
+    "red",
+    "green",
+    "blue",
+    "yellow"
+  ],
+  "fingerprints": {
+    "test": "e61c8d719cedc7bec78f271dc92ad21bc02446a8fe05a03d37a3d7d05a6e734d",
+    "train": "d05665af6f22070722d825f47a95f7697ef5542522eaa0f0ef12ad74973e5be5",
+    "validation": "7fd2c3f5c0ab9378ca47f1a229f5142945ac7bf575ebef6151936d51550dda4e"
+  },
+  "generator_seed": 1801,
+  "image_ceiling": 0.5,
+  "lead_target": 0.15,
+  "manifest_sha256": "9fff27ce3983871ab082065a8dff7c9060f3c9470b54fe8b90a98697462b6af4",
+  "paired": "Both predictions correct; group by image, or by (family, question).",
+  "question_ceiling": 0.25,
+  "selection": "Highest validation correct count, earliest epoch on ties.",
+  "shapes": [
+    "circle",
+    "square",
+    "triangle"
+  ],
+  "test_unit": "Every question on each original and swapped render, equally weighted.",
+  "version": 1
+}

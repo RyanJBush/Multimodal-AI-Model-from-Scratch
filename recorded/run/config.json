@@ -1,0 +1,17 @@
+{
+  "architecture": "ColorReader-v1",
+  "batch_size": 64,
+  "device": "cpu",
+  "epochs": 32,
+  "learning_rate": 0.003,
+  "manifest_sha256": "9fff27ce3983871ab082065a8dff7c9060f3c9470b54fe8b90a98697462b6af4",
+  "optimizer": "Adam",
+  "os": "Windows",
+  "pillow": "12.3.0",
+  "protocol_sha256": "b02ffbb85046e0322a6f97e8fb598251b0970207176adabddf670b7b8ed5b99e",
+  "python": "3.13.7",
+  "seed": 1818,
+  "selection": "Highest validation correct count, earliest epoch on ties.",
+  "threads": 2,
+  "torch": "2.14.1+cpu"
+}

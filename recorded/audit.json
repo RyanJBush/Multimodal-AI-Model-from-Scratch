@@ -1,0 +1,297 @@
+{
+  "fixture": {
+    "families": {
+      "test": 180,
+      "train": 648,
+      "validation": 108
+    },
+    "fingerprints": {
+      "test": "e61c8d719cedc7bec78f271dc92ad21bc02446a8fe05a03d37a3d7d05a6e734d",
+      "train": "d05665af6f22070722d825f47a95f7697ef5542522eaa0f0ef12ad74973e5be5",
+      "validation": "7fd2c3f5c0ab9378ca47f1a229f5142945ac7bf575ebef6151936d51550dda4e"
+    },
+    "images": 1872,
+    "question_color_counts": {
+      "test": {
+        "circle": {
+          "blue": 60,
+          "green": 60,
+          "red": 60,
+          "yellow": 60
+        },
+        "square": {
+          "blue": 60,
+          "green": 60,
+          "red": 60,
+          "yellow": 60
+        },
+        "triangle": {
+          "blue": 60,
+          "green": 60,
+          "red": 60,
+          "yellow": 60
+        }
+      },
+      "train": {
+        "circle": {
+          "blue": 216,
+          "green": 216,
+          "red": 216,
+          "yellow": 216
+        },
+        "square": {
+          "blue": 216,
+          "green": 216,
+          "red": 216,
+          "yellow": 216
+        },
+        "triangle": {
+          "blue": 216,
+          "green": 216,
+          "red": 216,
+          "yellow": 216
+        }
+      },
+      "validation": {
+        "circle": {
+          "blue": 36,
+          "green": 36,
+          "red": 36,
+          "yellow": 36
+        },
+        "square": {
+          "blue": 36,
+          "green": 36,
+          "red": 36,
+          "yellow": 36
+        },
+        "triangle": {
+          "blue": 36,
+          "green": 36,
+          "red": 36,
+          "yellow": 36
+        }
+      }
+    },
+    "unique_pixel_hashes": 1872
+  },
+  "predictions_file_sha256": "c27fe8c58685c25e276f113fee40e1cd672cb7f91c03a50e76f4a21518983a58",
+  "protocol_sha256": "b02ffbb85046e0322a6f97e8fb598251b0970207176adabddf670b7b8ed5b99e",
+  "recomputed": {
+    "fused": {
+      "by_color": {
+        "blue": [
+          179,
+          180
+        ],
+        "green": [
+          178,
+          180
+        ],
+        "red": [
+          178,
+          180
+        ],
+        "yellow": [
+          179,
+          180
+        ]
+      },
+      "by_shape": {
+        "circle": [
+          236,
+          240
+        ],
+        "square": [
+          238,
+          240
+        ],
+        "triangle": [
+          240,
+          240
+        ]
+      },
+      "confusion": [
+        [
+          178,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          178,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          179,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          179
+        ]
+      ],
+      "correct": 714,
+      "same_image": [
+        355,
+        360
+      ],
+      "swap": [
+        356,
+        360
+      ],
+      "total": 720
+    },
+    "image_only": {
+      "by_color": {
+        "blue": [
+          75,
+          180
+        ],
+        "green": [
+          129,
+          180
+        ],
+        "red": [
+          125,
+          180
+        ],
+        "yellow": [
+          30,
+          180
+        ]
+      },
+      "by_shape": {
+        "circle": [
+          137,
+          240
+        ],
+        "square": [
+          115,
+          240
+        ],
+        "triangle": [
+          107,
+          240
+        ]
+      },
+      "confusion": [
+        [
+          125,
+          29,
+          22,
+          4
+        ],
+        [
+          31,
+          129,
+          18,
+          2
+        ],
+        [
+          39,
+          42,
+          75,
+          24
+        ],
+        [
+          57,
+          58,
+          35,
+          30
+        ]
+      ],
+      "correct": 359,
+      "same_image": [
+        0,
+        360
+      ],
+      "swap": [
+        93,
+        360
+      ],
+      "total": 720
+    },
+    "question_only": {
+      "by_color": {
+        "blue": [
+          0,
+          180
+        ],
+        "green": [
+          0,
+          180
+        ],
+        "red": [
+          120,
+          180
+        ],
+        "yellow": [
+          60,
+          180
+        ]
+      },
+      "by_shape": {
+        "circle": [
+          60,
+          240
+        ],
+        "square": [
+          60,
+          240
+        ],
+        "triangle": [
+          60,
+          240
+        ]
+      },
+      "confusion": [
+        [
+          120,
+          0,
+          0,
+          60
+        ],
+        [
+          120,
+          0,
+          0,
+          60
+        ],
+        [
+          120,
+          0,
+          0,
+          60
+        ],
+        [
+          120,
+          0,
+          0,
+          60
+        ]
+      ],
+      "correct": 180,
+      "same_image": [
+        20,
+        360
+      ],
+      "swap": [
+        0,
+        360
+      ],
+      "total": 720
+    }
+  },
+  "status": "pass",
+  "targets": {
+    "accuracy_pass": true,
+    "lead_pass": true
+  }
+}
