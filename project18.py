@@ -41,6 +41,8 @@ def main():
     for cmd in (fit, ev):
         cmd.add_argument("--data", type=Path, default=DATA)
         cmd.add_argument("--run", type=Path, default=RUN)
+    rend = subs.add_parser("evaluate-renderer", help="evaluate all three frozen checkpoints on matched renderer shifts")
+    rend.add_argument("--out", type=Path, required=True, help="new output directory")
     pred = subs.add_parser("predict", help="answer a question about a 32 x 32 image")
     pred.add_argument("--checkpoint", type=Path, default=RUN / "fused.pt")
     pred.add_argument("--image", type=Path, required=True)
@@ -55,6 +57,10 @@ def main():
         train(args.data, args.run, seed=args.seed, epochs=args.epochs, threads=args.threads)
     elif args.command == "evaluate":
         evaluate(args.data, args.run)
+    elif args.command == "evaluate-renderer":
+        from renderer_holdout import evaluate_renderer
+        evaluate_renderer(DATA, RUN, Path("recorded/renderer-v2/protocol.json"), args.out)
+        print(args.out / "metrics.json")
     elif args.command == "predict":
         predict(args.checkpoint, args.image, [args.question])
     else:

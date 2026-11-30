@@ -1,6 +1,7 @@
 """New scene families rendered under matched color, texture and angle conditions."""
 import csv
 import itertools
+import json
 import math
 import random
 from pathlib import Path
@@ -11,7 +12,7 @@ from torch.utils.data import TensorDataset
 
 from evaluation import score
 from fixture import (BACKGROUND, COLORS, RGB, SHAPES, SIZE, boxes, digest, encoded,
-                     load_fixture, question, read_json, save_json, tokens)
+                     load_fixture, question, read_json, tokens)
 from learning import MODES, classify, load_model, setup, tensor_image
 
 # The same family layout and two color assignments occur in every condition.
@@ -93,6 +94,8 @@ def scenes(data, seed, blocks):
 def evaluate_renderer(data, run, protocol_path, out):
     protocol = read_json(protocol_path)
     original, _ = load_fixture(data)
+    if protocol["conditions"] != {k: list(v) for k, v in CONDITIONS.items()}:
+        raise ValueError("Renderer conditions differ from freeze")
     if digest(encoded(original)) != protocol["original_protocol_sha256"]:
         raise ValueError("Original data protocol changed")
     rows, images, checksum = scenes(data, protocol["seed"], protocol["blocks"])
@@ -122,8 +125,9 @@ def evaluate_renderer(data, run, protocol_path, out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=False)
     with (out / "predictions.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
-    save_json(out / "metrics.json", metrics)
+    (out / "metrics.json").write_text(json.dumps(metrics, indent=2, sort_keys=True) + "\n",
+                                      encoding="utf-8", newline="\n")
     return metrics

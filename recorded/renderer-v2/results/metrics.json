@@ -1,0 +1,192 @@
+{
+  "combined": {
+    "fused": {
+      "correct": 144,
+      "same_image": [
+        30,
+        144
+      ],
+      "swap": [
+        44,
+        144
+      ],
+      "total": 288
+    },
+    "image_only": {
+      "correct": 90,
+      "same_image": [
+        0,
+        144
+      ],
+      "swap": [
+        4,
+        144
+      ],
+      "total": 288
+    },
+    "question_only": {
+      "correct": 72,
+      "same_image": [
+        8,
+        144
+      ],
+      "swap": [
+        0,
+        144
+      ],
+      "total": 288
+    }
+  },
+  "dim": {
+    "fused": {
+      "correct": 227,
+      "same_image": [
+        83,
+        144
+      ],
+      "swap": [
+        99,
+        144
+      ],
+      "total": 288
+    },
+    "image_only": {
+      "correct": 119,
+      "same_image": [
+        0,
+        144
+      ],
+      "swap": [
+        11,
+        144
+      ],
+      "total": 288
+    },
+    "question_only": {
+      "correct": 72,
+      "same_image": [
+        8,
+        144
+      ],
+      "swap": [
+        0,
+        144
+      ],
+      "total": 288
+    }
+  },
+  "rotated": {
+    "fused": {
+      "correct": 183,
+      "same_image": [
+        72,
+        144
+      ],
+      "swap": [
+        87,
+        144
+      ],
+      "total": 288
+    },
+    "image_only": {
+      "correct": 141,
+      "same_image": [
+        0,
+        144
+      ],
+      "swap": [
+        38,
+        144
+      ],
+      "total": 288
+    },
+    "question_only": {
+      "correct": 72,
+      "same_image": [
+        8,
+        144
+      ],
+      "swap": [
+        0,
+        144
+      ],
+      "total": 288
+    }
+  },
+  "textured": {
+    "fused": {
+      "correct": 272,
+      "same_image": [
+        130,
+        144
+      ],
+      "swap": [
+        136,
+        144
+      ],
+      "total": 288
+    },
+    "image_only": {
+      "correct": 136,
+      "same_image": [
+        0,
+        144
+      ],
+      "swap": [
+        18,
+        144
+      ],
+      "total": 288
+    },
+    "question_only": {
+      "correct": 72,
+      "same_image": [
+        8,
+        144
+      ],
+      "swap": [
+        0,
+        144
+      ],
+      "total": 288
+    }
+  },
+  "upright": {
+    "fused": {
+      "correct": 278,
+      "same_image": [
+        134,
+        144
+      ],
+      "swap": [
+        139,
+        144
+      ],
+      "total": 288
+    },
+    "image_only": {
+      "correct": 144,
+      "same_image": [
+        0,
+        144
+      ],
+      "swap": [
+        34,
+        144
+      ],
+      "total": 288
+    },
+    "question_only": {
+      "correct": 72,
+      "same_image": [
+        8,
+        144
+      ],
+      "swap": [
+        0,
+        144
+      ],
+      "total": 288
+    }
+  }
+}
