@@ -87,5 +87,18 @@ The seven local tests cover seed-controlled generation, family and pixel leakage
 
 **Estimated effort** was 10 hours across the five milestones (1 + 2 + 3 + 2 + 2 hours), within the requested 8–12 hour planning range and 30-hour cap. **Observed elapsed time** from preflight to final local verification was approximately 9 minutes on November 29, 2026, including overlapping computation and audit work. This is session wall time. The recorded three-model training loops took **12.7 wall seconds** and **25.4 process CPU seconds** combined. The report gives timings by model.
 
-**Next experiment.** Freeze a new test fixture with rotated shapes and evaluate the same checkpoints to measure sensitivity to the upright silhouettes.
+## Frozen renderer-shift evaluation
 
+The same 72 new scene families were rendered under five matched conditions. Each family contributed two questions on each of two color-swapped images. The table gives ordinary correct answers out of 288, both questions correct out of 144 pairs, and both color-swap answers correct out of 144 pairs, in that order.
+
+| Condition | Fused | Image only | Question only |
+|---|---:|---:|---:|
+| upright | 278 / 134 / 139 | 144 / 0 / 34 | 72 / 8 / 0 |
+| dim | 227 / 83 / 99 | 119 / 0 / 11 | 72 / 8 / 0 |
+| textured | 272 / 130 / 136 | 136 / 0 / 18 | 72 / 8 / 0 |
+| rotated | 183 / 72 / 87 | 141 / 0 / 38 | 72 / 8 / 0 |
+| combined | 144 / 30 / 44 | 90 / 0 / 4 | 72 / 8 / 0 |
+
+The new renderer inscribes squares and triangles in their bounding boxes. Even upright geometry differs from the training renderer. Dim uses 60% foreground brightness. Textured uses a deterministic striped background. Rotated turns polygons by ±28 degrees, with circles invariant. Combined applies all three changes. The holdout excludes every original split’s shape/box geometry and RGB hashes. Conditions share layouts, so the 1,440 answers are correlated.
+
+Run `python project18.py evaluate-renderer --out renderer-check` in the CPU environment above. The command requires a fresh output directory, checks all three checkpoint hashes and the ordered scene/pixel manifest, then writes per-question predictions and metrics. Seed 183011, the protocol and checkpoint identities were committed before scoring. [Frozen protocol](recorded/renderer-v2/protocol.json) · [All predictions](recorded/renderer-v2/results/predictions.csv) · [Exact counts](recorded/renderer-v2/results/metrics.json)

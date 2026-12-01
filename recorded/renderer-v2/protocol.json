@@ -1,0 +1,39 @@
+{
+  "blocks": 4,
+  "checkpoints": {
+    "fused": "7c9fa1bb1b196783f4329795df9642bea1f94919331cd0e2d84b36d097bef0af",
+    "image_only": "e6c2ee6bb57c99dc2da11225200009e723707b529047108553e6709d3e20e414",
+    "question_only": "8e9b64fde93eec4ae9017876d6217294a2efb3293206989650fb57550fe8f024"
+  },
+  "conditions": {
+    "combined": [
+      0.6,
+      true,
+      28
+    ],
+    "dim": [
+      0.6,
+      false,
+      0
+    ],
+    "rotated": [
+      1.0,
+      false,
+      28
+    ],
+    "textured": [
+      1.0,
+      true,
+      0
+    ],
+    "upright": [
+      1.0,
+      false,
+      0
+    ]
+  },
+  "original_protocol_sha256": "b02ffbb85046e0322a6f97e8fb598251b0970207176adabddf670b7b8ed5b99e",
+  "scene_manifest_sha256": "c402456d25c6b86e755d22f1d805723b70be97400ecea0f6a9fefa55bf84ab10",
+  "seed": 183011,
+  "unit": "72 composition-balanced new families under all five conditions; two image variants and two questions per image. Exact category equality for ordinary accuracy, both correct for either pair metric. No training, tuning or selection."
+}
